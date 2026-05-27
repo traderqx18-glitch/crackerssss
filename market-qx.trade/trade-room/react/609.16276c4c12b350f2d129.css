@@ -1,0 +1,26 @@
+.RjxoO {
+    align-items: center;
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+    margin: 14px
+}
+
+.xAiuL {
+    display: grid;
+    gap: 10px
+}
+
+.xAiuL.mZ4vZ {
+    grid-template-columns: 20px 1fr
+}
+
+.xAiuL.KNYTh {
+    grid-template-columns: 1fr 20px
+}
+
+.xAiuL span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}

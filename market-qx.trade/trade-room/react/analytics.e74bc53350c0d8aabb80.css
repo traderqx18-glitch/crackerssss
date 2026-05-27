@@ -1,0 +1,91 @@
+:export {
+    transitionTime: .2s;
+    preloaderAnimationTime: 2.5s;
+    preloaderAnimation: preloaderOpacityShimmer 2.5s forwards linear infinite
+}
+
+.analytics__header {
+    align-items: center;
+    display: flex;
+    margin-bottom: 15px
+}
+
+.analytics__body {
+    display: flex;
+    margin-top: 30px
+}
+
+@media(max-width:1023px) {
+    .analytics__body {
+        display: block
+    }
+}
+
+.analytics__column {
+    width: calc(35% - 10px)
+}
+
+@media(max-width:1535px) {
+    .analytics__column {
+        width: calc(50% - 10px)
+    }
+}
+
+@media(max-width:1023px) {
+    .analytics__column {
+        width: 100%
+    }
+}
+
+.analytics__column:last-child {
+    margin-inline-start: 20px;
+    width: calc(65% - 10px)
+}
+
+@media(max-width:1535px) {
+    .analytics__column:last-child {
+        width: calc(50% - 10px)
+    }
+}
+
+@media(max-width:1023px) {
+    .analytics__column:last-child {
+        margin: 20px 0 0;
+        width: 100%
+    }
+}
+
+.analytics__block-instruments {
+    display: flex;
+    margin-top: 20px
+}
+
+@media(max-width:1535px) {
+    .analytics__block-instruments {
+        display: block
+    }
+}
+
+.analytics__block-instrument {
+    width: calc(50% - 10px)
+}
+
+.analytics__block-instrument:last-child {
+    margin-inline-start: 20px
+}
+
+@media(max-width:1535px) {
+    .analytics__block-instrument {
+        width: 100%
+    }
+    .analytics__block-instrument:last-child {
+        margin: 20px 0 0
+    }
+}
+
+.analytics__nodata-label {
+    font-size: 40px;
+    line-height: 100px;
+    opacity: .2;
+    text-align: center
+}

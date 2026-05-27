@@ -1,0 +1,23 @@
+.h4W5u {
+    margin: 100px auto 20%;
+    text-align: center;
+    width: -moz-max-content;
+    width: max-content
+}
+
+@media(max-width:1023px) {
+    .h4W5u {
+        margin: 30px auto
+    }
+}
+
+.jHU3F {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 6px
+}
+
+.XSrzw {
+    color: var(--color-black-50)
+}

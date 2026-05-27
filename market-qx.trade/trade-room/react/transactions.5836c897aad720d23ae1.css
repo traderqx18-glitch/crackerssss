@@ -1,0 +1,115 @@
+:export {
+    transitionTime: .2s;
+    preloaderAnimationTime: 2.5s;
+    preloaderAnimation: preloaderOpacityShimmer 2.5s forwards linear infinite
+}
+
+.transactions__header {
+    align-items: center;
+    display: flex;
+    width: 100%
+}
+
+.transactions__header.right {
+    margin: 0 0 0 auto
+}
+
+.transactions__loader {
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 64px
+}
+
+.transactions-list-wrapper {
+    position: relative
+}
+
+.transactions-list--loading {
+    opacity: .1
+}
+
+.transactions-list__header {
+    display: grid;
+    grid-template-columns: calc(18% - 50px) 15% 18% 15% 24% 10%;
+    grid-column-gap: 10px;
+    color: var(--color-black-50);
+    font-size: 12px;
+    line-height: 16px;
+    padding: 0 10px
+}
+
+.transactions-list__header div:last-child {
+    margin-inline-start: auto
+}
+
+.transactions-list__header div:last-child.right {
+    margin-left: 0;
+    margin-right: auto
+}
+
+@media(max-width:1023px) {
+    .transactions-list__header {
+        grid-template-columns: repeat(3, 1fr)
+    }
+    .transactions-list__header div:nth-child(2),
+    .transactions-list__header div:nth-child(4),
+    .transactions-list__header div:nth-child(5) {
+        display: none
+    }
+}
+
+@media(max-width:567px) {
+    .transactions-list__header {
+        grid-template-columns: repeat(2, 1fr)
+    }
+    .transactions-list__header div:nth-child(3) {
+        display: none
+    }
+}
+
+.transactions-filters {
+    align-items: center;
+    display: flex;
+    margin: 15px 0;
+    padding: 0 10px
+}
+
+@media(max-width:1214px) {
+    .transactions-filters {
+        flex-wrap: wrap
+    }
+}
+
+@media(max-width:567px) {
+    .transactions-filters {
+        margin: 15px 0;
+        padding: 0
+    }
+}
+
+.transactions-pages {
+    display: flex;
+    margin-inline-start: auto;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none
+}
+
+@media(max-width:1023px) {
+    .transactions-pages {
+        display: none
+    }
+}
+
+.transactions-pages__mobile {
+    display: none
+}
+
+@media(max-width:1023px) {
+    .transactions-pages__mobile {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0 0
+    }
+}
